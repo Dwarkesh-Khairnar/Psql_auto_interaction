@@ -38,6 +38,7 @@ export default async function handler(req, res) {
         default:
             day="Error: Please pay attention to the problem."
             break;
+        // in jurnelly its not excute
     }
 
     console.log("CRON TRIGGERED AT:", new Date().toISOString());
